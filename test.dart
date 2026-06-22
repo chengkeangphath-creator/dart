@@ -13,6 +13,5 @@ void main(){
   print ("Your id = $id");
   print ("Your name = $name");
   print ("Your Salary = $Salary");
-  print ("Your position = $position");
-  print ("Your stop work = $stopwork");
+
 }
