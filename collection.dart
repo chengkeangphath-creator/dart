@@ -26,7 +26,5 @@ print(Ave);
 //sort reab lek pi toch tv thom
 Ave.sort();
 print (Ave);
-// reab lek pi thom tv toch
-Ave.sort((a, b) => b.compareTo(a));
-print(Ave);
+
 }

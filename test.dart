@@ -10,7 +10,7 @@ void main(){
   var stopwork = 2; 
   stopwork = 1;
   //output 
-  print ("Your id = $id");
+ 
   print ("Your name = $name");
   print ("Your Salary = $Salary");
 
